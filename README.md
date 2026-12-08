@@ -200,3 +200,4 @@
 
 ## License
 ![CC0](http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)
+* [QuoteKit Lite](https://www.framer.com/marketplace/components/quotekit-lite/) - Free, pure client-side Framer code component for interactive quote and pricing calculators with zero external scripts or monthly embed fees.
