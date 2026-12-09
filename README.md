@@ -194,6 +194,7 @@
 * [Wireframe Kit](https://framer.com/assets/static/downloads/kits/wireframe-kit.zip) - Basic wireframe elements to blueprint your next big project. Direct link.
 * [AllFramer](https://allframer.club/) - Discover the curated list of Framer templates, components, blocks, plugins, and more with a blazing-fast search & filter experience!
 * [Checkout Page](https://checkoutpage.com/platforms/framer) - Native plugin for selling digital products, subscriptions, and event tickets on your Framer site through your own Stripe account.
+* [CSV to CMS](https://www.framer.com/marketplace/plugins/csv-to-cms/) - Free Framer plugin that imports a CSV file into a CMS collection, with column mapping, type checks and a preview before anything is written.
 
 
 ---
