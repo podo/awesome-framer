@@ -16,11 +16,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       # 403/429 are accepted because Medium, Udemy, Skillshare and similar sites block bots.
+      # facebook.com, designers.how, framerbook.com and prototypingwithframer.com are excluded:
+      # they block bots or time out from CI runners but load fine in a browser.
       - uses: lycheeverse/lychee-action@v2
         with:
           args: >-
             --no-progress --max-retries 2 --timeout 30
             --accept 200..=299,403,429
             --exclude 'facebook\.com' --exclude 'designers\.how'
+            --exclude 'framerbook\.com' --exclude 'prototypingwithframer\.com'
             README.md
           fail: true
