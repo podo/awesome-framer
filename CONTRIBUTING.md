@@ -11,6 +11,11 @@ Ensure your pull request adheres to the following guidelines:
 - Make sure your text editor is set to remove trailing whitespace.
 - New categories or improvements to the existing categorization are welcome.
 - Pull requests should have a useful title and include a link to the package and why it should be included.
+- The entry must be specific to Framer. A general tool that can export to Framer among many other tools does not qualify.
+- Prefer free tools or tools with a free tier. If it is paid, say so in the description (for example, "Premium" or "Paid"), and list it from the Framer Marketplace where possible.
+- If you made it, say so in the pull request.
+- Put the entry in the best-fitting section (for example, Plugins for Framer plugins) and keep each section's order, with new entries at the end.
+- Check that your link works. A weekly check reports dead links, and dead entries are removed.
 
 Thank you for your suggestion!
 
