@@ -1,0 +1,26 @@
+name: Check links
+
+on:
+  pull_request:
+    paths: [README.md]
+  schedule:
+    - cron: '0 6 * * 1' # weekly, catches link rot
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lychee:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # 403/429 are accepted because Medium, Udemy, Skillshare and similar sites block bots.
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress --max-retries 2 --timeout 30
+            --accept 200..=299,403,429
+            --exclude 'facebook\.com' --exclude 'designers\.how'
+            README.md
+          fail: true
