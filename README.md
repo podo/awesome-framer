@@ -175,6 +175,7 @@
 * [framer-seed](https://github.com/alexchantastic/framer-seed) - Use Framer Library in your preferred editor and environment.
 * [AllFramer](https://allframer.club/) - Discover the curated list of Framer templates, components, blocks, plugins, and more with a blazing-fast search & filter experience!
 * [Deframer](https://deframer.co) - Converts a published Framer site into a Next.js, Astro, React Router, TanStack Start, Vite, Nuxt or static HTML project, with a free side-by-side preview before download.
+* [Kavelynt Intake](https://www.framer.com/marketplace/templates/kavelynt-intake/) - Paid website template for freelancers and small studios, with a built-in project-brief form and a matching enquiry tracker.
 
 ---
 
