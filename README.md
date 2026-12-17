@@ -175,6 +175,7 @@
 * [framer-seed](https://github.com/alexchantastic/framer-seed) - Use Framer Library in your preferred editor and environment.
 * [AllFramer](https://allframer.club/) - Discover the curated list of Framer templates, components, blocks, plugins, and more with a blazing-fast search & filter experience!
 * [Deframer](https://deframer.co) - Converts a published Framer site into a Next.js, Astro, React Router, TanStack Start, Vite, Nuxt or static HTML project, with a free side-by-side preview before download.
+* [Shelfferry for Framer](https://addons.greatwork.company/framer-shopify?ref=podo-awesome-framer) - Shelfferry syncs your Shopify catalog into Framer CMS collections and adds a buy button, a cart and live prices that check out on Shopify.
 
 ---
 
