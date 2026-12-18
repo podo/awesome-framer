@@ -175,6 +175,7 @@
 * [framer-seed](https://github.com/alexchantastic/framer-seed) - Use Framer Library in your preferred editor and environment.
 * [AllFramer](https://allframer.club/) - Discover the curated list of Framer templates, components, blocks, plugins, and more with a blazing-fast search & filter experience!
 * [Deframer](https://deframer.co) - Converts a published Framer site into a Next.js, Astro, React Router, TanStack Start, Vite, Nuxt or static HTML project, with a free side-by-side preview before download.
+* [Sourceferry for Framer](https://addons.greatwork.company/framer-export?ref=podo-awesome-framer) - Export Framer pages as static HTML and CSS or a Next.js project with breakpoints, styles, images and CMS content, or sync every publish to GitHub as a pull request.
 
 ---
 
