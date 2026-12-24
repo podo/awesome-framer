@@ -175,6 +175,7 @@
 * [framer-seed](https://github.com/alexchantastic/framer-seed) - Use Framer Library in your preferred editor and environment.
 * [AllFramer](https://allframer.club/) - Discover the curated list of Framer templates, components, blocks, plugins, and more with a blazing-fast search & filter experience!
 * [Deframer](https://deframer.co) - Converts a published Framer site into a Next.js, Astro, React Router, TanStack Start, Vite, Nuxt or static HTML project, with a free side-by-side preview before download.
+* [Markdown to Framer CSV](https://deban.app/tools/markdown-to-framer-csv/) - Free page that turns Markdown files into a CSV for Framer CMS, or checks a CSV and lists the rows to fix before you import it.
 
 ---
 
