@@ -12,9 +12,12 @@ Ensure your pull request adheres to the following guidelines:
 - New categories or improvements to the existing categorization are welcome.
 - Pull requests should have a useful title and include a link to the package and why it should be included.
 - The entry must be specific to Framer. A general tool that can export to Framer among many other tools does not qualify.
-- Prefer free tools or tools with a free tier. If it is paid, say so in the description (for example, "Premium" or "Paid"), and list it from the Framer Marketplace where possible.
+- Prefer free tools or tools with a free tier. A time-limited trial is not a free tier; if that is all a tool offers, it is paid, so say so in the description (for example, "Premium" or "Paid").
+- If a paid tool has a Framer Marketplace listing, link to the Marketplace listing rather than the vendor's own page.
 - If you made it, say so in the pull request.
+- If AI tools helped write the pull request, say so in the pull request; disclosed AI-assisted or AI-authored pull requests are judged on the tool's merits.
 - Put the entry in the best-fitting section (for example, Plugins for Framer plugins) and keep each section's order, with new entries at the end.
+- Do not add referral, affiliate or tracking parameters (such as `?ref=` or `utm_`) to links.
 - Check that your link works. A weekly check reports dead links, and dead entries are removed.
 
 Thank you for your suggestion!
