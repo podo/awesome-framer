@@ -107,7 +107,6 @@
 * [Framer-Highlightr](https://github.com/jonahvsweb/Framer-Highlightr) - Custom Framer module that shows hotspots over clickable layers in your prototype.
 * [SVGLayer](https://github.com/joshpuckett/FramerModules/tree/master/SVGLayer) - Module and corresponding Sketch plugin that make it trivial to work with SVG Paths in Framer.
 * [VRComponent](https://github.com/jonastreub/VRComponent) - Virtual reality component for Framer.
-* [3D Touch Module](https://web.archive.org/web/20160119142233/http://jrdn.io/dO4r) - Module for iOS 3D Touch support by [Jordan Dobson](https://twitter.com/jordandobson).
 * [Simple Android Ripple](https://github.com/imaaronjames/Simple-Android-Ripple) - Framer module for adding touch ripple animations to any layer.
 * [Simple Android Keyboards](https://github.com/imaaronjames/Simple-Android-Keyboards) - Easily add a static Android Keyboard to your Framer Studio project with just one line of code.
 * [Simple Android Toast](https://github.com/imaaronjames/Simple-Android-Toast) - Use this module to easily add Android toasts to your Framer Studio projects.
@@ -159,7 +158,7 @@
 * [QuoteKit Lite](https://www.framer.com/marketplace/components/quotekit-lite/) - Free Framer code component for interactive quote and pricing calculators.
 
 ## Plugins
-* [Checkout Page](https://checkoutpage.com/platforms/framer) - Native plugin for selling digital products, subscriptions, and event tickets on your Framer site through your own Stripe account.
+* [Checkout Page](https://www.framer.com/marketplace/plugins/checkout-page/) - Native plugin for selling digital products, subscriptions, and event tickets on your Framer site through your own Stripe account.
 * [Blog Import](https://www.framer.com/marketplace/plugins/blog-import-squarespace-wordpress/) - Plugin that moves a Squarespace, WordPress, Blogger, Medium or Ghost blog into Framer CMS, with its images and redirects from old post URLs.
 * [CSV to CMS](https://www.framer.com/marketplace/plugins/csv-to-cms/) - Free Framer plugin that imports a CSV file into a CMS collection, with column mapping, type checks and a preview before anything is written.
 * [Template QA](https://qa.shashankthigale.com/) - Free plugin and web checker that opens a published Framer site at eight screen widths and lists layout, accessibility and SEO problems with the fix for each.
