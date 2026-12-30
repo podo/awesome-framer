@@ -162,6 +162,7 @@
 * [Blog Import](https://www.framer.com/marketplace/plugins/blog-import-squarespace-wordpress/) - Plugin that moves a Squarespace, WordPress, Blogger, Medium or Ghost blog into Framer CMS, with its images and redirects from old post URLs.
 * [CSV to CMS](https://www.framer.com/marketplace/plugins/csv-to-cms/) - Free Framer plugin that imports a CSV file into a CMS collection, with column mapping, type checks and a preview before anything is written.
 * [Template QA](https://qa.shashankthigale.com/) - Free plugin and web checker that opens a published Framer site at eight screen widths and lists layout, accessibility and SEO problems with the fix for each.
+* [Crawlable Pagination](https://www.framer.com/marketplace/plugins/crawlable-pagination/) - Generates real, crawlable `/blog/page/2`, `/3` CMS archive URLs with server-rendered post links and numbered page links for SEO (Free for 2 pages, $39 once for unlimited).
 
 ## Sites
 * [Prototyping With Framer](http://www.prototypingwithframer.com) - Blog by Kenny Chen with lots of great examples, tutorials.
