@@ -162,7 +162,7 @@
 * [Blog Import](https://www.framer.com/marketplace/plugins/blog-import-squarespace-wordpress/) - Plugin that moves a Squarespace, WordPress, Blogger, Medium or Ghost blog into Framer CMS, with its images and redirects from old post URLs.
 * [CSV to CMS](https://www.framer.com/marketplace/plugins/csv-to-cms/) - Free Framer plugin that imports a CSV file into a CMS collection, with column mapping, type checks and a preview before anything is written.
 * [Template QA](https://qa.shashankthigale.com/) - Free plugin and web checker that opens a published Framer site at eight screen widths and lists layout, accessibility and SEO problems with the fix for each.
-* [Deckflag Live Chat](https://www.framer.com/marketplace/plugins/deckflag-live-chat/) - Paid live chat for your Framer site: the plugin adds it to every page and shows whether it is published, and your team answers visitors from a Telegram group.
+* [Deckflag Live Chat](https://www.framer.com/marketplace/plugins/deckflag-live-chat/) - Paid live chat for your Framer site: turn it on in the plugin, see whether it is published, and answer visitors from a Telegram group with your team.
 
 ## Sites
 * [Prototyping With Framer](http://www.prototypingwithframer.com) - Blog by Kenny Chen with lots of great examples, tutorials.
